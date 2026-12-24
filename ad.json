@@ -1,12 +1,12 @@
 {
-  "showAd": false,
-  "text": "PlayStation®5",
-  "symbol": "playstation.logo",
-  "symbolColorIntUn": 7,
-  "symbolColorIntDeux": 12,
+  "showAd": true,
+  "text": "聖誕快樂",
+  "symbol": "party.popper.fill",
+  "symbolColorIntUn": 10,
+  "symbolColorIntDeux": 3,
   "symbolColorIntTrois": 12,
   "hasLink": false,
   "url": "https://www.apple.com/",
-  "showAdMarker": true,
+  "showAdMarker": false,
   "requestReview": true
 }
