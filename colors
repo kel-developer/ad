@@ -1,0 +1,22 @@
+    var adSymbolColorUn: Color {
+        switch ad?.symbolColorIntUn {
+        case 0: .red
+        case 1: .orange
+        case 2: .yellow
+        case 3: .green
+        case 4: .mint
+        case 5: .teal
+        case 6: .cyan
+        case 7: .blue
+        case 8: .indigo
+        case 9: .purple
+        case 10: .pink
+        case 11: .brown
+        case 12: .white
+        case 13: .gray
+        case 14: .black
+        case 20: .primary
+        case 21: .secondary
+        default: .white
+        }
+    }
