@@ -1,12 +1,12 @@
 {
-  "showAd": false,
-  "text": "祝大家聖誕節快樂",
-  "symbol": "party.popper.fill",
-  "symbolColorIntUn": 10,
+  "showAd": true,
+  "text": "2027 新年大快樂",
+  "symbol": "fireworks",
+  "symbolColorIntUn": 1,
   "symbolColorIntDeux": 2,
   "symbolColorIntTrois": 12,
   "hasLink": false,
   "url": "https://www.apple.com/",
   "showAdMarker": false,
-  "requestReview": false
+  "requestReview": true
 }
